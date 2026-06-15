@@ -1,7 +1,7 @@
-This repository distributes a derivative database of OpenStreetMap data.
+This repository distributes a derivative database built from two sources.
 
+== OpenStreetMap ==
 © OpenStreetMap contributors.
-
 Licensed under the Open Data Commons Open Database License (ODbL) v1.0.
 Full license text: https://opendatacommons.org/licenses/odbl/1-0/
 
@@ -11,5 +11,16 @@ Summary of obligations when reusing this data:
   adapted database under ODbL 1.0 as well.
 - You may add to or modify the data, but keep this notice intact.
 
+== Digiroad (Finnish Transport Infrastructure Agency / Väylävirasto) ==
+© Väylävirasto / Digiroad.
+Licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0).
+Full license text: https://creativecommons.org/licenses/by/4.0/
+
+Digiroad "Sallittu mopoille" supplementary traffic-sign data is used to add
+moped=yes access tags to cycleways before the routing tiles are built. CC BY
+has no share-alike requirement, so this data is combined with the ODbL
+OpenStreetMap database under attribution to both sources.
+
+== Tooling ==
 The Valhalla tile format and tooling are © the Valhalla project (MIT licensed);
 this license applies to the data contained in the tiles.
